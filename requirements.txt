@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+Pillow
+matplotlib
+pyarrow>=15.0.0
